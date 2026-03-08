@@ -1,0 +1,104 @@
+{
+   "checksum": "f8f562a2063b69984805ff4ab842d97d",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13417461459354503",
+            "date_last_used": "0",
+            "guid": "0e891a4e-8796-4cf3-850e-90263fa366a1",
+            "id": "7",
+            "name": "McAfee Security",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://www.mcafee.com/consumer/v/browserfav/dell.html",
+            "visit_count": 0
+         }, {
+            "children": [ {
+               "date_added": "13406926492553737",
+               "date_last_used": "0",
+               "guid": "f19fd5c3-7d51-4bdb-9859-6e6c188e28fa",
+               "id": "9",
+               "name": "Dell Auction",
+               "show_icon": false,
+               "source": "import_fre",
+               "type": "url",
+               "url": "http://www.dellauction.com/",
+               "visit_count": 0
+            }, {
+               "date_added": "13406926492556514",
+               "date_last_used": "0",
+               "guid": "7f5339fe-f282-4dab-892d-b79ae5812966",
+               "id": "10",
+               "name": "Dell",
+               "show_icon": false,
+               "source": "import_fre",
+               "type": "url",
+               "url": "http://www1.ap.dell.com/content/default.aspx?c=in&l=en&s=gen",
+               "visit_count": 0
+            }, {
+               "date_added": "13406926492564785",
+               "date_last_used": "0",
+               "guid": "af29ac7b-83c8-4498-b1d6-1296d6661f6e",
+               "id": "11",
+               "name": "Support.Dell.Com",
+               "show_icon": false,
+               "source": "import_fre",
+               "type": "url",
+               "url": "http://www.dell.com/support/home",
+               "visit_count": 0
+            } ],
+            "date_added": "13417461461706693",
+            "date_last_used": "0",
+            "date_modified": "0",
+            "guid": "8bf58009-b5b8-4367-8b00-a0d7dd4b81f4",
+            "id": "8",
+            "name": "Dell",
+            "source": "import_fre",
+            "type": "folder"
+         } ],
+         "date_added": "13417461459135364",
+         "date_last_used": "0",
+         "date_modified": "13417461459354503",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Favorites bar",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13417461459135364",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other favorites",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13417461459135364",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile favorites",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "workspaces_v2": {
+         "children": [  ],
+         "date_added": "13417461459135364",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "75aa6670-344f-549d-b742-660f029506ab",
+         "id": "5",
+         "name": "Workspaces",
+         "source": "unknown",
+         "type": "folder"
+      }
+   },
+   "version": 1
+}

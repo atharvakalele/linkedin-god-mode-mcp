@@ -1,0 +1,6 @@
+2026/03/09-01:03:15.162 904 Reusing MANIFEST c:\Users\athar\Desktop\Jobs\linkedin_mcp\linkedin_session\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/03/09-01:03:15.163 904 Recovering log #26
+2026/03/09-01:03:15.163 904 Reusing old log c:\Users\athar\Desktop\Jobs\linkedin_mcp\linkedin_session\Default\EdgeCoupons/coupons_data.db/000026.log 
+2026/03/09-01:03:15.198 6488 Level-0 table #30: started
+2026/03/09-01:03:15.202 6488 Level-0 table #30: 681700 bytes OK
+2026/03/09-01:03:15.203 6488 Delete type=0 #26

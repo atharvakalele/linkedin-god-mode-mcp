@@ -1,0 +1,92 @@
+0:02:42 Tab4 StartNav125 #renderer-script #auto_subframe
+0:02:42 Tab4 FinishNav125
+0:02:42 Tab4 PageLoad
+0:02:42 Tab4 StartNav126 #renderer-user #auto_subframe
+0:02:42 Tab4 StartNav127 #renderer-user #auto_subframe
+0:02:42 Tab4 FinishNav123
+0:02:43 Tab4 PageLoad
+0:02:43 Tab4 FinishNav127
+0:02:43 Tab4 FinishNav126
+0:02:43 Tab4 PageLoad
+0:02:44 Tab4 StartNav128 #renderer-script #auto_subframe
+0:02:44 Tab4 FinishNav128
+0:02:44 Tab4 PageLoad
+0:02:44 Tab4 StartNav129 #renderer-user #auto_subframe
+0:02:45 Tab4 FinishNav129
+0:02:45 Tab4 PageLoad
+0:02:45 Tab4 StartNav130 #renderer-script #auto_subframe
+0:02:45 Tab4 FinishNav130
+0:02:45 Tab4 PageLoad
+0:02:45 Tab4 StartNav131 #renderer-user #auto_subframe
+0:02:46 Tab4 FinishNav131
+0:02:46 Tab4 PageLoad
+0:02:46 Tab4 StartNav132 #renderer-script #auto_subframe
+0:02:46 Tab4 FinishNav132
+0:02:46 Tab4 PageLoad
+0:02:46 Tab4 StartNav133 #renderer-user #auto_subframe
+0:02:46 Tab4 StartNav134 #renderer-script #auto_subframe
+0:02:46 Tab4 StartNav135 #renderer-script #auto_subframe
+0:02:46 Tab4 FinishNav134
+0:02:46 Tab4 FinishNav135
+0:02:46 Tab4 StartNav136 #renderer-script #auto_subframe
+0:02:46 Tab4 FinishNav133
+0:02:46 Tab4 PageLoad
+0:02:47 Tab4 StartNav137 #renderer-script #auto_subframe
+0:02:47 Tab4 FinishNav137
+0:02:47 Tab4 PageLoad
+0:02:47 Tab4 PageLoad
+0:02:47 Tab4 StartNav138 #renderer-script #auto_subframe
+0:02:47 Tab4 FinishNav138
+0:02:47 Tab4 PageLoad
+0:02:47 Tab4 PageLoad
+0:02:47 Tab4 FinishNav136
+0:02:47 Tab4 PageLoad
+0:02:47 Tab4 StartNav139 #google #renderer-script #auto_subframe
+0:02:47 Tab4 StartNav140 #renderer-script #auto_subframe
+0:02:47 Tab4 FinishNav140
+0:02:47 Tab4 PageLoad
+0:02:47 Tab4 StartNav141 #renderer-user #auto_subframe
+0:02:47 Tab4 FinishNav139
+0:02:47 Tab4 FinishNav141
+0:02:47 Tab4 PageLoad
+0:02:47 Tab4 StartNav142 #renderer-script #auto_subframe
+0:02:47 Tab4 FinishNav142
+0:02:47 Tab4 PageLoad
+0:02:47 Tab4 StartNav143 #renderer-script #auto_subframe
+0:02:48 Tab4 StartNav144 #renderer-script #auto_subframe
+0:02:48 Tab4 FinishNav144
+0:02:48 Tab4 PageLoad
+0:02:48 Tab4 PageLoad #google
+0:02:48 Tab4 PageLoad
+0:02:48 Tab4 FinishNav143
+0:02:48 Tab4 PageLoad
+0:02:48 Tab4 StartNav145 #renderer-script #auto_subframe
+0:02:48 Tab4 FinishNav145
+0:02:48 Tab4 PageLoad
+0:02:48 Tab4 StartNav146 #renderer-script #auto_subframe
+0:02:48 Tab4 FinishNav146
+0:02:48 Tab4 PageLoad
+0:02:49 Tab4 StartNav147 #renderer-script #auto_subframe
+0:02:49 Tab4 FinishNav147
+0:02:49 Tab4 PageLoad
+0:02:49 Tab4 StartNav148 #renderer-script #auto_subframe
+0:02:49 Tab4 FinishNav148
+0:02:49 Tab4 PageLoad
+0:02:55 Tab4 StartNav149 #renderer-script #auto_subframe
+0:02:55 Tab4 FinishNav149
+0:02:55 Tab4 StartNav150 #renderer-script #auto_subframe
+0:02:55 Tab4 FinishNav150
+0:02:55 Tab4 StartNav151 #renderer-script #link
+0:02:55 Tab4 PageLoad #failure
+0:02:55 Tab4 FinishNav151
+0:02:55 Tab4 PageLoad
+0:02:58 Tab4 StartNav152 #renderer-user #link
+0:02:58 Tab4 FinishNav152
+0:02:59 Tab4 StartNav153 #renderer-user #auto_subframe
+0:02:59 Tab4 StartNav154 #renderer-user #auto_subframe
+0:02:59 Tab4 FinishNav153
+0:02:59 Tab4 FinishNav154
+0:02:59 Tab4 PageLoad
+0:02:59 Tab4 PageLoad
+0:03:09 Widget Closed: StatusBubble
+0:03:42 Microsoft.Shutdown.ExitIgnoreUnloadHandlers
